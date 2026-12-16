@@ -10839,6 +10839,21 @@
       }
     },
     {
+      "displayName": "Первый Семейный",
+      "id": "pervysemeyny-d5eaac",
+      "locationSet": {"include": ["ru"]},
+      "tags": {
+        "brand": "Первый Семейный",
+        "brand:en": "Pervy Semeyny",
+        "brand:ru": "Первый Семейный",
+        "brand:wikidata": "Q142618891",
+        "name": "Первый Семейный",
+        "name:en": "Pervy Semeyny",
+        "name:ru": "Первый Семейный",
+        "shop": "supermarket"
+      }
+    },
+    {
       "displayName": "Перекрёсток",
       "id": "perekryostok-d5eaac",
       "locationSet": {"include": ["ru"]},
